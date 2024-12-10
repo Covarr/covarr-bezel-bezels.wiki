@@ -1,3 +1,4 @@
+# Covarr's Bezel-Bezels
 ## [[Home]]
 ## [[Installation & Setup]]
 * [Prerequisites](Installation-&-Setup#prerequisites)
