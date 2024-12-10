@@ -1,4 +1,3 @@
-# :clipboard: Installation & Setup
 > [!NOTE]
 >  These directions are written for retro emulation handhelds. They should work on some consoles and PC handhelds as well, but certain steps may require some adapting for your particular device and RetroArch installation.
 
