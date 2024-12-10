@@ -1,5 +1,5 @@
 > [!NOTE]
-> Presets for 750p as well asall 16:10 aspect ratios are currently incomplete. These will be finished by the time updated assets are released for them.
+> Presets for 750p as well as all 16:10 aspect ratios are currently incomplete. These will be finished by the time updated assets are released for them.
 
 # 16:9
 
