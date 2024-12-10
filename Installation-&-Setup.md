@@ -1,11 +1,11 @@
 > [!NOTE]
 >  These directions are written for retro emulation handhelds. They should work on some consoles and PC handhelds as well, but certain steps may require some adapting for your particular device and RetroArch installation.
 
-# Prerequisites
+## Prerequisites
 - A device with a working RetroArch installation
 - A microSD card reader
 
-# Directions
+## Directions
 1. Download and extract the latest `Covarr_Bezel-Bezels` archive from the release page.
 2. Insert your microSD card and copy the appropriate folder for your device's resolution to `(Your Retroarch directory)\.retroarch\overlay`. This will vary by device.
 3. Put the microSD card into your device and start it up.
