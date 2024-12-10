@@ -22,4 +22,4 @@
 14. Set the appropriate numbers for position and width/height as provided in the System Presets chart below.
 15. Press B twice to return to the main Settings menu, select `Main Menu`, then select `Quick Menu`.
 16. Select `Overrides`, and then `Save Content Directory Overrides`.
-17. If you wish to use shaders, continue to Optional Shader Configuration. Otherwise, repeat from step 4 onward for all desired systems.
+17. If you wish to use shaders, continue to [[Optional Shader Configuration]]. Otherwise, repeat from step 4 onward for all desired systems.
