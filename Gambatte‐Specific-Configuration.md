@@ -1,3 +1,8 @@
+> [!NOTE]
+> These steps aren't _strictly_ required, however they are highly recommended, especially for the DMG bezels.
+
+## Directions
+
 1. From the Quick Menu, scroll down and select `Core Options`.
 2. Go to the `GB Colorization` option.
    - If you're using `Nintendo_GB_DMG_Shader.cfg`, select `OFF`.
