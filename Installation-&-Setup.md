@@ -6,8 +6,8 @@
 - A microSD card reader
 
 ## Directions
-1. Download and extract the latest `Covarr_Bezel-Bezels` archive from the release page.
-2. Insert your microSD card and copy the appropriate folder for your device's resolution to `(Your Retroarch directory)\.retroarch\overlay`. This will vary by device.
+1. Download and extract the [latest release](https://github.com/Covarr/covarr-bezel-bezels/releases/latest), making sure to select the appropriate resolution for your device.
+2. After extracting the zip file, insert your microSD card and copy the extracted folder for your device's resolution to `(Your Retroarch directory)\.retroarch\overlay`. This will vary by device.
 3. Put the microSD card into your device and start it up.
 4. Launch a game for the system you wish to set up.
 5. Open RetroArch's Quick Menu.
